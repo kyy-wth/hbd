@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selamat Ulang Tahun Keyla</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffe6f2;
+            color: #333;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+        #container {
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+        .slide {
+            display: none;
+        }
+        .slide.active {
+            display: block;
+        }
+        .text-border {
+            border: 3px solid #ff69b4;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px auto;
+            background-color: #fff;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            font-size: 18px;
+            line-height: 1.6;
+        }
+        .cake {
+            font-size: 100px;
+            animation: bounce 2s infinite;
+            cursor: pointer;
+            margin: 50px 0;
+        }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateY(0);
+            }
+            40% {
+                transform: translateY(-30px);
+            }
+            60% {
+                transform: translateY(-15px);
+            }
+        }
+        button {
+            background-color: #ff69b4;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 10px;
+        }
+        button:hover {
+            background-color: #ff1493;
+        }
+        .roses {
+            font-size: 50px;
+            animation: fadeIn 3s ease-in-out;
+            margin-top: 20px;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        .petals {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            overflow: hidden;
+        }
+        .petal {
+            position: absolute;
+            font-size: 30px;
+            color: #ff69b4;
+            animation: fall 5s linear infinite;
+        }
+        @keyframes fall {
+            0% { transform: translateY(-100px) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Elemen Audio untuk Musik -->
+    <audio id="birthdayMusic" autoplay loop>
+        <source src="GUITAR_COVER.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung elemen audio.
+    </audio>
+
+    <div id="container">
+        <!-- Slide 1: Animasi Kue -->
+        <div class="slide active" id="slide1">
+            <div class="cake" onclick="nextSlide()">🎂</div>
+            <p>Klik kue ini keyy!!</p>
+        </div>
+
+        <!-- Slide 2: Pembuka -->
+        <div class="slide" id="slide2">
+            <div class="text-border">
+
+                <p>halo cantikk, selamat ulang tahun yaa<br>
+                hari ini spesial banget, karena orang sekuat dan seindah kamu lahir tepat di tanggal ini. semoga momen ini jadi awal dari banyak hal baik yang akan datang untuk kamu.</p>
+            </div>
+            <button onclick="prevSlide()">Back</button>
+            <button onclick="nextSlide()">Next</button>
+        </div>
+
+        <!-- Slide 3: Harapan untuk hidupnya -->
+        <div class="slide" id="slide3">
+            <div class="text-border">
+
+                <p>di umur yang baru ini, aku berharap setiap langkah kamu dipermudah, setiap usaha kamu dilancarkan, dan setiap doa baik yang kamu bisikkan pelan pelan dikabulkan satu per satu. kamu pantas dapat hidup yang lega, tenang, dan penuh kebahagiaan yang tulus.</p>
+            </div>
+            <button onclick="prevSlide()">Back</button>
+            <button onclick="nextSlide()">Next</button>
+        </div>
+
+        <!-- Slide 4: Tentang kekuatannya -->
+        <div class="slide" id="slide4">
+            <div class="text-border">
+                
+                <p>terimakasih sudah bertahan sejauh ini, walaupun banyak hal yang kadang bikin kamu capek. kamu kuat banget, jauh lebih kuat dari apa yang kamu kira. kamu sudah melewati banyak hal yang orang lain mungkin nggak akan sanggup. aku bangga banget sama kamu.</p>
+            </div>
+            <button onclick="prevSlide()">Back</button>
+            <button onclick="nextSlide()">Next</button>
+        </div>
+
+        <!-- Slide 5: Tentang dirinya yang berharga -->
+        <div class="slide" id="slide5">
+            <div class="text-border">
+
+                <p>kamu itu hadir sebagai sosok yang penuh cahaya, yang ngga cuma bikin dunia kamu sendiri lebih indah, tapi juga dunia orang-orang yang sayang sama kamu. kamu itu berharga, selalu. jangan pernah ragu sama itu.</p>
+            </div>
+            <button onclick="prevSlide()">Back</button>
+            <button onclick="nextSlide()">Next</button>
+        </div>
+
+        <!-- Slide 6: Tentang masa depannya -->
+        <div class="slide" id="slide6">
+            <div class="text-border">
+
+                <p>semoga umur baru ini membawa kamu ke tempat-tempat yang lebih baik, lebih damai, dan lebih membahagiakan. semoga kamu dipertemukan sama orang-orang yang tulus, situasi yang mendukung, dan kesempatan yang bikin kamu tumbuh semakin hebat.</p>
+            </div>
+            <button onclick="prevSlide()">Back</button>
+            <button onclick="nextSlide()">Next</button>
+        </div>
+
+        <!-- Slide 7: Apresiasi pribadi -->
+        <div class="slide" id="slide7">
+            <div class="text-border">
+                
+                <p>makasih ya sudah hadir sejauh ini, sudah jadi sosok yang selalu kasih warna, tawa, dan cerita baru. aku bersyukur banget bisa kenal kamu, bisa lihat kamu tumbuh, bisa lihat cara kamu berjuang, dan bisa bangga sama semua proses kamu.</p>
+            </div>
+            <button onclick="prevSlide()">Back</button>
+            <button onclick="nextSlide()">Next</button>
+        </div>
+
+        <!-- Slide 8: Penutup manis dengan animasi bunga -->
+        <div class="slide" id="slide8">
+            <div class="text-border">
+
+                <p>semoga hari harimu berjalan dengan indah, dan semoga sepanjang tahun ini kamu menemukan hal-hal kecil yang bikin hati kamu hangat. my best wishes for you, selalu. 🩷✨</p>
+            </div>
+            <div class="roses">🌹🌹🌹</div>
+            <div class="petals">
+                <div class="petal" style="left: 10%; animation-delay: 0s;">🌸</div>
+                <div class="petal" style="left: 20%; animation-delay: 1s;">🌸</div>
+                <div class="petal" style="left: 30%; animation-delay: 2s;">🌸</div>
+                <div class="petal" style="left: 40%; animation-delay: 3s;">🌸</div>
+                <div class="petal" style="left: 50%; animation-delay: 4s;">🌸</div>
+                <div class="petal" style="left: 60%; animation-delay: 5s;">🌸</div>
+                <div class="petal" style="left: 70%; animation-delay: 6s;">🌸</div>
+                <div class="petal" style="left: 80%; animation-delay: 7s;">🌸</div>
+                <div class="petal" style="left: 90%; animation-delay: 8s;">🌸</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let currentSlide = 1;
+        const totalSlides = 8;
+
+        function showSlide(slideNumber) {
+            document.querySelectorAll('.slide').forEach(slide => slide.classList.remove('active'));
+            document.getElementById('slide' + slideNumber).classList.add('active');
+            currentSlide = slideNumber;
+        }
+
+        function nextSlide() {
+            if (currentSlide < totalSlides) {
+                showSlide(currentSlide + 1);
+            }
+        }
+
+        function prevSlide() {
+            if (currentSlide > 1) {
+                showSlide(currentSlide - 1);
+            }
+        }
+
+        // Pastikan musik dimainkan setelah interaksi pengguna (untuk browser yang memblokir autoplay)
+        document.addEventListener('click', function() {
+            const music = document.getElementById('birthdayMusic');
+            if (music.paused) {
+                music.play();
+            }
+        });
+    </script>
+</body>
+</html>
